@@ -2,7 +2,7 @@
 accompanistPermissions = "0.37.3"
 agp = "9.4.0"
 bcprovJdk18on = "1.86"
-c2pa = "0.0.17"
+c2pa = "0.1.2"
 cameraxVersion = "1.6.2"
 coil = "2.7.0"
 coilCompose = "2.7.0"
